@@ -10,8 +10,9 @@ module VimeoMe2
 
       # Get one album by it's ID
       # @param [String] album_id The Id of the album.
-      def get_video(video_id)
-        get("/videos/#{video_id}")
+      # @param [Object] Arguments passed to http_request (optional keys include: headers, query)
+      def get_video(video_id, **args)
+        get("/videos/#{video_id}", **args)
       end
 
     end
