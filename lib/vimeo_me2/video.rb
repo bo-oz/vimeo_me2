@@ -2,11 +2,13 @@ $:.unshift(File.dirname(__FILE__))
 require "http/http_request"
 require "video/comment"
 require "video/preset"
+require "video/thumbnail"
 
 module VimeoMe2
   class Video < VimeoMe2::VimeoObject
     include VimeoMe2::VideoMethods::Comment
     include VimeoMe2::VideoMethods::Preset
+    include VimeoMe2::VideoMethods::Thumbnail
 
     attr_reader :video, :video_id
 
