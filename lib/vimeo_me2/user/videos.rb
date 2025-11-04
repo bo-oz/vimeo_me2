@@ -14,6 +14,10 @@ module VimeoMe2
         get("/videos/#{video_id}")
       end
 
+      def search_videos(**args)
+        get('https://api.vimeo.com/videos', **args)
+      end
+
     end
   end
 end
